@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms nyayachain_ai_paused_fail_closed
+#print axioms nyayachain_ai_bad_sig_fail_closed
+#print axioms nyayachain_ai_replay_rejected
+#print axioms nyayachain_ai_exec_preserves_quota
+end LeanVerify
